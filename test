@@ -1,17 +1,8 @@
-fn getValue(i32 i) i32 {
-    if i < 0 {
-        ret 0
+fn main() i32 {
+    if x == 0 {
+        ret 1
     }
 
-    ret i
-}
-
-fn main() i32 {
-    i32 x{0}
-    i32 y{getValue(x)}
-
-    y += x
-
-    ret y
+    ret 0
 }
 

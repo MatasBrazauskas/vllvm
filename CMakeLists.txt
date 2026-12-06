@@ -56,11 +56,28 @@ list(REVERSE LLVM_PREFIXES)
 find_package(LLVM REQUIRED CONFIG HINTS ${LLVM_PREFIXES})
 message(STATUS "Using LLVM ${LLVM_PACKAGE_VERSION} from ${LLVM_DIR}")
 
-file(GLOB SOURCE_FILES CONFIGURE_DEPENDS "src/*.cpp")
+# Each compiler stage lives in its own top-level directory. List them explicitly:
+# a bare "*/*.cpp" glob would also pick up sources from build trees such as
+# cmake-build-debug/.
+set(VLLVM_MODULES
+        lexer
+        parser
+        static_analysis
+        code_generation
+        utilities)
+
+set(SOURCE_FILES main.cpp)
+foreach (MODULE IN LISTS VLLVM_MODULES)
+    file(GLOB MODULE_SOURCES CONFIGURE_DEPENDS "${MODULE}/*.cpp")
+    list(APPEND SOURCE_FILES ${MODULE_SOURCES})
+endforeach ()
 
 add_executable(vllvm ${SOURCE_FILES})
 
-target_include_directories(vllvm PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/include")
+# Headers are included relative to the project root (e.g. "lexer/Lexer.hpp"), so
+# the root is the only include directory needed. CMake does not expand wildcards
+# in include paths.
+target_include_directories(vllvm PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}")
 
 # SYSTEM must precede the scope keyword, and it keeps the IDE from reporting
 # warnings out of LLVM's own headers.

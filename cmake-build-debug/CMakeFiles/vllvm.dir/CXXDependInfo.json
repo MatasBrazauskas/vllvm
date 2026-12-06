@@ -14,7 +14,7 @@
 	"forward-modules-from-target-dirs" : [],
 	"include-dirs" : 
 	[
-		"/home/matas/Repos/vllvm/include",
+		"/home/matas/Repos/vllvm",
 		"/usr/lib/llvm-21/include"
 	],
 	"language" : "CXX",
@@ -22,35 +22,45 @@
 	"module-dir" : "/home/matas/Repos/vllvm/cmake-build-debug/CMakeFiles/vllvm.dir",
 	"sources" : 
 	{
-		"CMakeFiles/vllvm.dir/src/CodeGen.cpp.o" : 
+		"CMakeFiles/vllvm.dir/code_generation/CodeGen.cpp.o" : 
 		{
 			"language" : "CXX",
-			"source" : "/home/matas/Repos/vllvm/src/CodeGen.cpp"
+			"source" : "/home/matas/Repos/vllvm/code_generation/CodeGen.cpp"
 		},
-		"CMakeFiles/vllvm.dir/src/Lexer.cpp.o" : 
+		"CMakeFiles/vllvm.dir/lexer/Lexer.cpp.o" : 
 		{
 			"language" : "CXX",
-			"source" : "/home/matas/Repos/vllvm/src/Lexer.cpp"
+			"source" : "/home/matas/Repos/vllvm/lexer/Lexer.cpp"
 		},
-		"CMakeFiles/vllvm.dir/src/Parser.cpp.o" : 
+		"CMakeFiles/vllvm.dir/lexer/LexerUtils.cpp.o" : 
 		{
 			"language" : "CXX",
-			"source" : "/home/matas/Repos/vllvm/src/Parser.cpp"
+			"source" : "/home/matas/Repos/vllvm/lexer/LexerUtils.cpp"
 		},
-		"CMakeFiles/vllvm.dir/src/StaticCheck.cpp.o" : 
+		"CMakeFiles/vllvm.dir/main.cpp.o" : 
 		{
 			"language" : "CXX",
-			"source" : "/home/matas/Repos/vllvm/src/StaticCheck.cpp"
+			"source" : "/home/matas/Repos/vllvm/main.cpp"
 		},
-		"CMakeFiles/vllvm.dir/src/Utils.cpp.o" : 
+		"CMakeFiles/vllvm.dir/parser/Parser.cpp.o" : 
 		{
 			"language" : "CXX",
-			"source" : "/home/matas/Repos/vllvm/src/Utils.cpp"
+			"source" : "/home/matas/Repos/vllvm/parser/Parser.cpp"
 		},
-		"CMakeFiles/vllvm.dir/src/main.cpp.o" : 
+		"CMakeFiles/vllvm.dir/static_analysis/StaticCheck.cpp.o" : 
 		{
 			"language" : "CXX",
-			"source" : "/home/matas/Repos/vllvm/src/main.cpp"
+			"source" : "/home/matas/Repos/vllvm/static_analysis/StaticCheck.cpp"
+		},
+		"CMakeFiles/vllvm.dir/utilities/FileHandler.cpp.o" : 
+		{
+			"language" : "CXX",
+			"source" : "/home/matas/Repos/vllvm/utilities/FileHandler.cpp"
+		},
+		"CMakeFiles/vllvm.dir/utilities/Utils.cpp.o" : 
+		{
+			"language" : "CXX",
+			"source" : "/home/matas/Repos/vllvm/utilities/Utils.cpp"
 		}
 	}
 }

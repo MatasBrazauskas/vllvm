@@ -1,13 +1,17 @@
 ninja_dyndep_version = 1.0
-build CMakeFiles/vllvm.dir/src/CodeGen.cpp.o: dyndep
+build CMakeFiles/vllvm.dir/main.cpp.o: dyndep
 
-build CMakeFiles/vllvm.dir/src/Lexer.cpp.o: dyndep
+build CMakeFiles/vllvm.dir/lexer/Lexer.cpp.o: dyndep
 
-build CMakeFiles/vllvm.dir/src/Parser.cpp.o: dyndep
+build CMakeFiles/vllvm.dir/lexer/LexerUtils.cpp.o: dyndep
 
-build CMakeFiles/vllvm.dir/src/StaticCheck.cpp.o: dyndep
+build CMakeFiles/vllvm.dir/parser/Parser.cpp.o: dyndep
 
-build CMakeFiles/vllvm.dir/src/Utils.cpp.o: dyndep
+build CMakeFiles/vllvm.dir/static_analysis/StaticCheck.cpp.o: dyndep
 
-build CMakeFiles/vllvm.dir/src/main.cpp.o: dyndep
+build CMakeFiles/vllvm.dir/code_generation/CodeGen.cpp.o: dyndep
+
+build CMakeFiles/vllvm.dir/utilities/FileHandler.cpp.o: dyndep
+
+build CMakeFiles/vllvm.dir/utilities/Utils.cpp.o: dyndep
 
